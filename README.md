@@ -1,5 +1,9 @@
 # smart-retry
 
+![PyPI](https://img.shields.io/pypi/v/smart-retry)
+![Downloads](https://static.pepy.tech/badge/smart-retry)
+![License](https://img.shields.io/pypi/l/smart-retry)
+
 Smart, policy-driven API retry framework for Python.
 
 Production-ready retry system with:
